@@ -1,0 +1,1 @@
+# do-csv-to-shopify-amazon-etsy-product-import-template-generator
